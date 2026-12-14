@@ -27,7 +27,7 @@ dependencies:
   # PHPickerViewController, keeping photo library permissions out of our binary
   file_picker: 12.3.0
   uuid: 4.6.0
-  package_info_plus: 10.2.1
+  package_info_plus: 10.2.2
   url_launcher: 6.3.2
   pull_to_refresh: 2.0.0
   flutter_svg: 2.3.0
