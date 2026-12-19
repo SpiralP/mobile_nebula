@@ -16,7 +16,7 @@ jobs:
   build:
     permissions:
       contents: read
-    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@b19f9057e6e4f8754dcfef14fde34f70c694fd8e # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/build.yml@1f73a1a1cfad1a82eaf69851961488d1b626a4eb # main
     with:
       flake-attribute: default
       upload-build-result: true
