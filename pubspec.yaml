@@ -22,7 +22,7 @@ dependencies:
   flutter_web_plugins:
     sdk: flutter
 
-  path_provider: 2.1.6
+  path_provider: 2.1.7
   # 12.0.0 drops the DKImagePickerController dependency chain on iOS in favor of
   # PHPickerViewController, keeping photo library permissions out of our binary
   file_picker: 12.3.0
